@@ -1,0 +1,14 @@
+{
+  "name": "rentnest-house-rental-india",
+  "version": "1.0.0",
+  "description": "RentNest - Full-Stack Real Estate House Rental Web Application for India",
+  "scripts": {
+    "start": "cd backend && node server.js",
+    "seed": "cd backend && node seed.js",
+    "server": "cd backend && npm run dev",
+    "client": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build"
+  },
+  "author": "RentNest Team",
+  "license": "MIT"
+}
