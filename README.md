@@ -236,3 +236,8 @@ RentNest_Project/
 - Compliant with guidelines of the **Model Tenancy Act (MTA)**.
 - Adheres to standard 11-month residential lease protocols.
 - Includes Indian TDS threshold warnings for rents over ₹50,000/month.
+
+## Project Demo 
+Watch RentNest demonstration:
+
+https://drive.google.com/file/d/18Qgg9GgIYYIxe2Mg6lIgP2uld1A3sT0q/view?usp=sharing
